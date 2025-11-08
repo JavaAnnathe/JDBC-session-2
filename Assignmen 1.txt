@@ -1,0 +1,22 @@
+Create a schema university using following command in MySQL workbench
+CREATE SCHEMA `university` ;
+
+Create a table address in schema 'university' using the following command 
+CREATE TABLE Address(AddressID int,UnitNo int,StreetName varchar(255), Suburb varchar(255),City varchar(255),PIN int,State varchar(255),Country varchar(255));
+
+1.Write a Java program CreateAddressDemo and use JDBC to insert the a record in address table. Use the following command 
+INSERT INTO address  values(1,10,'First street','Chromepet','Chennai',600044,'Tamil Nadu','India');
+
+2.Write a Java program UpdateAddressDemo and use JDBC to update a record in address table. Use the following command
+update address set Suburb='Saidapet' " + "where AddressID = 1
+
+3.Write a Java program RetrieveAddressDemo and use JDBC to retrieve a record from address table. Use the following command
+select * from address where AddressID = 1
+
+4.Write a Java program DeleteAddressDemo and use JDBC to delete a record from address table.Use the following command
+delete from address where AddressID=1
+
+
+
+
+	
